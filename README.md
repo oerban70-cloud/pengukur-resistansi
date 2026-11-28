@@ -8,7 +8,7 @@ yang dicurigai putus atau berubah nilai, atau sekadar tahu nilai resistor
 tanpa label di laci komponenmu.
 
 Video penjelasan (60 detik):
-link menyusul setelah upload
+https://www.youtube.com/shorts/Pv2efoT56SA
 
 ## Komponen
 
